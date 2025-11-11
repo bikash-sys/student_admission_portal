@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested Table</title>
+    <style>
+        table, th, td {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;"><u>University Student Performance Dashboard</u></h1>
+    <!-- <st style="text-align: center;">Department Report - 2025</st> -->
+    <table style=" margin-left: auto; margin-right: auto;">
+        <caption>Department Report 2025</caption>
+        <tr>
+            <th>Department</th>
+            <th>Student Name</th>
+            <th>Marks(out of 100)</th>
+            <th>Details</th>
+        </tr>
+        <tr>
+            <td rowspan="3">Computer Science</td>
+            <td>Adarsh</td>
+            <td>95</td>
+            <td>A+</td>
+        </tr>
+        <tr>
+            <td>Riya</td>
+            <td>88</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>Sam</td>
+            <td>92</td>
+            <td>A+</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Mechanical</td>
+            <td>Arav</td>
+            <td>85</td>
+            <td>A</td>      
+        </tr>
+        <tr>
+            <td>Sneha</td>
+            <td>78</td>
+            <td>B+</td>
+        </tr>
+        <tr>
+            <td colspan ='4'>
+            <table style="margin-left: auto; margin-right: auto; box-shadow: 5px 5px 15px #888888;"> 
+                <caption>Extra Activity</caption>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Marks(out of 100)</th>
+                  
+                </tr>
+                <tr>
+                    <td>Michael</td>
+                    <td>82</td>
+                 
+                </tr>
+                <tr>
+                    <td>Sophia</td>
+                    <td>90</td>
+                
+                </tr>
+            </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"> </td>
+            <td>89.8</td>
+            <td>Average Marks</td>
+           </tr>
+    </table>
+</body>
+</html>
