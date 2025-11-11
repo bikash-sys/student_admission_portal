@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Newton College – Student Admission Portal</h1>
+    <h2>Welcome to the Online Admission Form</h2>
+    <img src="college.jpg" alt="image" width="300" height="200">
+    <p>Please fill in your details accurately to apply for admission to your preferred course.</p>
+    <hr>
+    <form id="admissionForm">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="number" id="contact" name="contact" required>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+            <option value="">Select a course</option>
+            <option value="cs">Computer Science</option>
+            <option value="math">Mathematics</option>
+            <option value="physics">Physics</option>
+        </select>
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" required></textarea>
+
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*" required>
+
+        <button type="submit">Submit</button>
+    </form>
+    <footer>
+        <p>© 2025 Newton College. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
